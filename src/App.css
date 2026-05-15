@@ -36,3 +36,35 @@
     transform: rotate(360deg);
   }
 }
+
+.like{
+  background-color: rgb(39, 127, 159);
+  display: flex;
+  justify-content: center;
+  color: white;   
+  padding: 30px;
+  border-radius: 10px;
+  width: 40%;
+}
+
+.like.img{
+  padding-left: 10px;
+}
+
+.DisplayName{
+  background-color: rgb(166, 95, 236);
+  color: white;   
+  padding: 30px;
+  border-radius: 10px;
+  width:40%;
+}
+
+.container{
+  display: flex;
+    justify-content: space-between;
+}
+
+.DisplayName h1{
+  font-size: 30px;
+  color: rgb(7, 7, 7);
+}
